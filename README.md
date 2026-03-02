@@ -1,11 +1,11 @@
 # Projeto Mini-Site Institucional - SENAI CIMATEC
 
-[cite_start]Este projeto consiste no desenvolvimento de um mini-site institucional simples, moderno e responsivo, criado como parte da Unidade Curricular de **Desenvolvimento Fullstack**[cite: 1, 3, 6]. [cite_start]O objetivo é fornecer uma presença online rápida para uma escola ou pequeno negócio[cite: 7].
+[cite_start]Este projeto consiste no desenvolvimento de um mini-site institucional simples, moderno e responsivo, criado como parte da Unidade Curricular de **Desenvolvimento Fullstack** O objetivo é fornecer uma presença online rápida para uma escola ou pequeno negócio.
 
 ## 🚀 Tecnologias Utilizadas
 
-* [cite_start]**HTML5**: Estruturação das páginas.
-* [cite_start]**CSS3**: Estilização, layout centralizado e responsividade (Mobile First).
+* [cite_start]**HTML**: Estruturação das páginas.
+* [cite_start]**CSS**: Estilização, layout centralizado e responsividade (Mobile First).
 * [cite_start]**Git & GitHub**: Versionamento de código e organização de commits.
 * [cite_start]**GitHub Pages**: Deploy e hospedagem do site (substituindo o Vercel).
 
